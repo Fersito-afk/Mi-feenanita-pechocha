@@ -1,0 +1,42 @@
+body {
+  background: linear-gradient(135deg, #ffe6f9, #e6f7ff, #f9f0ff);
+  font-family: 'Quicksand', sans-serif;
+  color: #5a3e5a;
+}
+
+h1, h2 {
+  font-family: 'Caveat', cursive;
+  text-shadow: 2px 2px 0px rgba(255, 255, 255, 0.8);
+}
+
+.heart-float {
+  position: absolute;
+  animation: floatUp linear infinite;
+  opacity: 0;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh) scale(0.5);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  80% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-10vh) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.gallery-img {
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+}
+
+.gallery-img:hover {
+  transform: scale(1.08) translateY(-5px);
+  box-shadow: 0 15px 30px rgba(255, 105, 180, 0.2);
+}
